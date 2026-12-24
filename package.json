@@ -55,11 +55,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mmparko/dsh-purge-rc3.git"
+    "url": "git+https://github.com/xiaoqiu93935/dsh-purge-rc3.git"
   },
-  "homepage": "https://github.com/mmparko/dsh-purge-rc3#readme",
+  "homepage": "https://github.com/xiaoqiu93935/dsh-purge-rc3#readme",
   "bugs": {
-    "url": "https://github.com/mmparko/dsh-purge-rc3/issues"
+    "url": "https://github.com/xiaoqiu93935/dsh-purge-rc3/issues"
   },
   "dsh": {
     "bundle": {
@@ -77,9 +77,9 @@
     },
     "install": {
       "preferred": "tarball",
-      "tarball": "https://github.com/mmparko/dsh-purge-rc3/archive/refs/heads/rc3.tar.gz",
-      "zip": "https://github.com/mmparko/dsh-purge-rc3/archive/refs/heads/rc3.zip",
-      "git": "https://github.com/mmparko/dsh-purge-rc3.git"
+      "tarball": "https://github.com/xiaoqiu93935/dsh-purge-rc3/archive/refs/heads/rc3.tar.gz",
+      "zip": "https://github.com/xiaoqiu93935/dsh-purge-rc3/archive/refs/heads/rc3.zip",
+      "git": "https://github.com/xiaoqiu93935/dsh-purge-rc3.git"
     },
     "compatibility": {
       "dsh": ">=0.2.1-rc.1 <0.4.0",
